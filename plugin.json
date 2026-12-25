@@ -1,0 +1,28 @@
+{
+  "name": "Subz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Subz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SUBZ",
+  "knobs": [
+    { "parameter": 3, "label": "Sub" },
+    { "parameter": 6, "label": "Tail" },
+    { "parameter": 9, "label": "Drive" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "LowBoost" },
+    { "parameter": 7, "label": "Mode" },
+    { "parameter": 8, "label": "Tune" }
+  ],
+  "file32": "VST/subz-arm32.so",
+  "file64": "VST/subz-arm64.so",
+  "description": "Puts a new octave under kicks, 808s and basses, in the shape of a 1970s black and walnut hi-fi rack: a subharmonic synthesizer with a level for each of its two bands, a low boost and an amber picture of the low end. Follow the source exactly an octave down, or ring a note you choose on every hit, with tail, drive, tight lows, mono lows and a phase that looks after itself. With a BENT page of eight circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

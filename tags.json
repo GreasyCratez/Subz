@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "subz",
+  "kind": "effect",
+  "style": "pitch-vocal",
+  "family": "Dynamics",
+  "tags": ["octave", "kick", "bass", "saturation", "exciter", "vintage", "punch", "circuit-bent"],
+  "clap": ["audio-effect", "pitch-shifter", "stereo"],
+  "vst3": "Fx|Pitch Shift"
+}
